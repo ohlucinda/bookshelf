@@ -9,3 +9,6 @@ a:not(.cover){display:inline-block;text-decoration:none;transition:transform .2s
 
 /* Desktop bookshelf scale */
 @media(min-width:1000px){main{max-width:1150px}h1{font-size:clamp(60px,5.5vw,69px)}.books{gap:55px}.cover{height:385px}.bookline a{font-size:34px}.kind{font-size:15px}.subtitle,.bio{font-size:17px}.bio img{width:193px}.bio{gap:55px}footer h2{font-size:34px}footer h2 small{font-size:17px}.detail p{font-size:17px}.detail h2{font-size:21px}.inside{font-size:17px}}
+
+/* White Morning: reduce space below final accordion */
+.detail.white-morning{margin-bottom:24px}.white-morning details:last-child>summary{padding-bottom:16px}.white-morning details:last-child>.inside{padding-bottom:0}.white-morning details:last-child>.inside>p:last-child{margin-bottom:0}
