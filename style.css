@@ -12,3 +12,6 @@ a:not(.cover){display:inline-block;text-decoration:none;transition:transform .2s
 
 /* White Morning: reduce space below final accordion */
 .detail.white-morning{margin-bottom:24px}.white-morning details:last-child>summary{padding-bottom:16px}.white-morning details:last-child>.inside{padding-bottom:0}.white-morning details:last-child>.inside>p:last-child{margin-bottom:0}
+
+/* Accordion and reading note typography */
+.detail summary{font-family:inherit;font-size:19px;color:#222}.detail .inside,.detail .note,.detail .note p,.detail .note h3{font-family:inherit;color:#222}@media(min-width:1000px){.detail summary{font-size:21px}}
