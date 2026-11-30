@@ -6,3 +6,6 @@ a:not(.cover){display:inline-block;text-decoration:none;transition:transform .2s
 
 /* Author site links */
 .bio-sites{display:flex;flex-wrap:wrap;gap:24px 40px;margin-top:28px}.bio-sites a{margin:0;line-height:1.55;padding:4px 0}.bio-sites a strong,.bio-sites a em,.bio-sites a span{display:block}.bio-sites a strong{font-size:16px;color:#222}.bio-sites a em{font-size:14px}.bio-sites a span{font-size:13px;margin-top:4px;overflow-wrap:anywhere}@media(max-width:650px){.bio-sites{flex-direction:column;align-items:flex-start;gap:18px}.bio-sites a{max-width:100%}}
+
+/* Desktop bookshelf scale */
+@media(min-width:1000px){main{max-width:1150px}h1{font-size:clamp(60px,5.5vw,69px)}.books{gap:55px}.cover{height:385px}.bookline a{font-size:34px}.kind{font-size:15px}.subtitle,.bio{font-size:17px}.bio img{width:193px}.bio{gap:55px}footer h2{font-size:34px}footer h2 small{font-size:17px}.detail p{font-size:17px}.detail h2{font-size:21px}.inside{font-size:17px}}
