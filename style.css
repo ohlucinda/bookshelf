@@ -3,3 +3,6 @@
 a:not(.cover){display:inline-block;text-decoration:none;transition:transform .2s ease}a:not(.cover):hover,a:not(.cover):focus-visible{transform:translateY(2px);text-decoration:none}a.back{display:block}@media(prefers-reduced-motion:reduce){a:not(.cover){transition:none}a:not(.cover):hover,a:not(.cover):focus-visible{transform:none}}
 
 .detail a[rel~="sponsored"]{font-weight:700}
+
+/* Author site links */
+.bio-sites{display:flex;flex-wrap:wrap;gap:24px 40px;margin-top:28px}.bio-sites a{margin:0;line-height:1.55;padding:4px 0}.bio-sites a strong,.bio-sites a em,.bio-sites a span{display:block}.bio-sites a strong{font-size:16px;color:#222}.bio-sites a em{font-size:14px}.bio-sites a span{font-size:13px;margin-top:4px;overflow-wrap:anywhere}@media(max-width:650px){.bio-sites{flex-direction:column;align-items:flex-start;gap:18px}.bio-sites a{max-width:100%}}
