@@ -18,3 +18,6 @@ a:not(.cover){display:inline-block;text-decoration:none;transition:transform .2s
 
 /* Separate web works and growing Honey series */
 @media(min-width:651px){.books.web-books{grid-template-columns:repeat(2,minmax(0,1fr))}.books.honey-books{grid-template-columns:repeat(3,minmax(0,1fr))}}
+
+/* Balance the independent web shelf across the available width */
+@media(min-width:651px){.books.web-books{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:55px}.web-books article{width:100%;max-width:340px;justify-self:center}.web-books .bookline{max-width:340px;margin:auto}.books.honey-books{border-top:1px solid #eee;padding-top:40px}}
