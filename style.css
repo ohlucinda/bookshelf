@@ -37,3 +37,6 @@ a:not(.cover){display:inline-block;text-decoration:none;transition:transform .2s
 
 /* Remove unused space above homepage covers while retaining image dimensions */
 .homepage .books .cover{height:auto;align-items:flex-start}.homepage .books .cover img{max-height:335px}@media(min-width:1000px){.homepage .books .cover img{max-height:385px}}@media(max-width:650px){.homepage .books .cover img{max-height:280px}}
+
+/* Mobile: equal separation between works and full-width author profile */
+@media(max-width:650px){.homepage .books.web-books,.homepage .books.honey-books{row-gap:var(--section-gap)}.homepage footer{margin-left:0;margin-right:0}.homepage .bio{grid-template-columns:minmax(0,1fr);gap:24px}.homepage .bio img{width:100px}.homepage .bio-sites{margin-top:40px}}
