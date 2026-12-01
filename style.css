@@ -28,3 +28,6 @@ a:not(.cover){display:inline-block;text-decoration:none;transition:transform .2s
 
 /* Align author profile with the actual left edge of the first cover */
 @media(min-width:651px){.homepage footer{margin-left:max(0px,calc((100% - 48px)/4 - 104.6875px))}}@media(min-width:1000px){.homepage footer{margin-left:max(0px,calc((100% - 55px)/4 - 120.3125px))}}@media(max-width:650px){.homepage footer{margin-left:max(0px,calc((100% - 175px)/2))}.homepage .bio{grid-template-columns:100px minmax(0,1fr);margin-right:0}.homepage footer{margin-right:0}}
+
+/* Center homepage title and subtitle */
+.homepage>h1,.homepage>.subtitle{text-align:center}
