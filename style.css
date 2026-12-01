@@ -17,4 +17,4 @@ a:not(.cover){display:inline-block;text-decoration:none;transition:transform .2s
 .detail summary{font-family:inherit;font-size:19px;color:#222}.detail .inside,.detail .note,.detail .note p,.detail .note h3{font-family:inherit;color:#222}@media(min-width:1000px){.detail summary{font-size:21px}}
 
 /* Shared shelf alignment */
-@media(min-width:651px){.books.web-books,.books.honey-books{grid-template-columns:repeat(3,minmax(0,1fr))}.books.honey-books{border-top:1px solid #eee;padding-top:40px}}
+@media(min-width:651px){.books.web-books,.books.honey-books{grid-template-columns:repeat(3,minmax(0,1fr))}.books.honey-books{padding-top:40px}}
