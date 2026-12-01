@@ -31,3 +31,6 @@ a:not(.cover){display:inline-block;text-decoration:none;transition:transform .2s
 
 /* Center homepage title and subtitle */
 .homepage>h1,.homepage>.subtitle{text-align:center}
+
+/* Uniform vertical spacing between homepage sections */
+.homepage{--section-gap:60px}.homepage>h1{margin-bottom:0}.homepage>.subtitle{margin-top:var(--section-gap);margin-bottom:0}.homepage .books.web-books{margin-top:var(--section-gap)}.homepage .books.web-books,.homepage .books.honey-books{margin-bottom:var(--section-gap)}.homepage .books.honey-books{margin-top:0}.homepage footer{padding-top:0}
