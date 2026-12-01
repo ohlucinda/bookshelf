@@ -18,4 +18,4 @@ a:not(.cover){display:inline-block;text-decoration:none;transition:transform .2s
 
 /* Balanced shelves for the current four works */
 @media(min-width:651px){.books.web-books,.books.honey-books{grid-template-columns:repeat(2,minmax(0,1fr));max-width:760px;margin-left:auto;margin-right:auto}.books article{min-width:0}.books .bookline{width:100%;max-width:300px;margin-left:auto;margin-right:auto}}
-.books.web-books{margin-bottom:48px}.books.honey-books{margin-top:0}@media(min-width:1000px){.books.web-books{margin-bottom:55px}}@media(max-width:650px){.books.web-books{margin-bottom:18px}}
+.books.web-books,.books.honey-books{margin-bottom:55px}.books.honey-books{margin-top:0}.books.honey-books+footer{padding-top:0}
