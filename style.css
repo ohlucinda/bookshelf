@@ -22,3 +22,6 @@ a:not(.cover){display:inline-block;text-decoration:none;transition:transform .2s
 
 /* Match web cover width to Honey covers without distortion */
 .web-books .cover img{max-width:min(100%,209.375px)}@media(min-width:1000px){.web-books .cover img{max-width:min(100%,240.625px)}}@media(max-width:650px){.web-books .cover img{max-width:min(100%,175px)}}
+
+/* Homepage section alignment */
+.homepage{max-width:800px}.homepage .books.web-books,.homepage .books.honey-books{max-width:none;margin-left:0;margin-right:0;margin-bottom:40px}.homepage .books .bookline{max-width:none}.homepage .books.honey-books{margin-top:0}.homepage footer{padding-top:0}.homepage .bio{grid-template-columns:193px minmax(0,1fr);gap:28px}.homepage .bio-sites{margin-top:12px}@media(max-width:650px){.homepage .bio{grid-template-columns:100px minmax(0,1fr);gap:16px}}
