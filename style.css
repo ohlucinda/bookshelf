@@ -34,3 +34,6 @@ a:not(.cover){display:inline-block;text-decoration:none;transition:transform .2s
 
 /* Uniform vertical spacing between homepage sections */
 .homepage{--section-gap:100px}.homepage>h1{margin-bottom:0}.homepage>.subtitle{margin-top:16px;margin-bottom:0}.homepage .books.web-books{margin-top:var(--section-gap)}.homepage .books.web-books,.homepage .books.honey-books{margin-bottom:var(--section-gap)}.homepage .books.honey-books{margin-top:0}.homepage footer{padding-top:0}
+
+/* Remove unused space above homepage covers while retaining image dimensions */
+.homepage .books .cover{height:auto;align-items:flex-start}.homepage .books .cover img{max-height:335px}@media(min-width:1000px){.homepage .books .cover img{max-height:385px}}@media(max-width:650px){.homepage .books .cover img{max-height:280px}}
