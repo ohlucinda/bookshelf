@@ -71,3 +71,11 @@ html[lang="en"] .homepage .bookline a{font-weight:400}
 
 /* Keep the reading link typographically identical to the section heading. */
 @media(min-width:1000px){.detail.white-morning .read-link{font-size:21px}}
+
+
+/* White Morning detail: cover and work information side by side, with four accordions below in two columns. */
+.detail.white-morning{grid-template-columns:30% minmax(0,1fr);column-gap:12%;row-gap:36px;align-items:start}
+.detail.white-morning>.accordions{grid-column:1/-1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:48px;align-items:start}
+.detail.white-morning>.work-cover img{display:block;width:100%;height:auto}
+.detail.white-morning>.work-info h1{margin-top:8px}
+@media(max-width:650px){.detail.white-morning{grid-template-columns:1fr;row-gap:24px}.detail.white-morning>.work-cover img{max-width:260px}.detail.white-morning>.accordions{grid-column:1;grid-template-columns:1fr;column-gap:0}}
