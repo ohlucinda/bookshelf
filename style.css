@@ -98,7 +98,7 @@ html[lang="en"] .homepage .bookline a{font-weight:400}
 .site-footer .site-footer__links em{font-size:14px;font-style:italic;color:#000}
 .site-footer .site-footer__links span{font-size:13px;color:#000;overflow-wrap:anywhere}
 .site-footer .site-footer__author{align-self:center;min-width:0;color:#000}
-.site-footer h2{margin:0 0 20px;color:#000;font-weight:normal;font-size:30px}
+.site-footer h2{margin:0 0 32px;color:#000;font-weight:normal;font-size:30px}
 .site-footer h2 small{font-size:15px;color:#000}
 .site-footer .site-footer__intro p{margin:0 0 16px;line-height:1.9;color:#000}
 @media(min-width:1000px){.site-footer h2{font-size:34px}.site-footer h2 small{font-size:17px}}
