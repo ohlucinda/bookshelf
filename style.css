@@ -48,3 +48,7 @@ html[lang="en"] body{font-family:'adobe-caslon-pro',Georgia,serif}
 
 /* English fragments on Japanese pages use Adobe Caslon Pro; Japanese text keeps its existing font. */
 :lang(en){font-family:'adobe-caslon-pro',Georgia,serif}
+
+
+/* White Morning: make the primary reading link easier to notice. */
+.detail.white-morning .read-link{font-weight:700}
