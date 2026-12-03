@@ -52,3 +52,8 @@ html[lang="en"] body{font-family:'adobe-caslon-pro',Georgia,serif}
 
 /* White Morning: make the primary reading link easier to notice. */
 .detail.white-morning .read-link{font-weight:700}
+
+
+/* English homepage: use regular weight for the main title and book titles. */
+html[lang="en"] .homepage>h1,
+html[lang="en"] .homepage .bookline a{font-weight:400}
