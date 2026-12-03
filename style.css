@@ -122,3 +122,17 @@ html[lang="en"] .homepage .bookline a{font-weight:400}
 .white-morning-author .bio-sites a strong,
 .white-morning-author .bio-sites a em,
 .white-morning-author .bio-sites a span{display:block;line-height:1.2;margin:0}
+
+
+/* White Morning author footer: use true black for all author text and site links. */
+.white-morning-author,
+.white-morning-author .bio,
+.white-morning-author .author-copy,
+.white-morning-author h2,
+.white-morning-author h2 small,
+.white-morning-author .author-intro,
+.white-morning-author .author-intro p,
+.white-morning-author .bio-sites a,
+.white-morning-author .bio-sites a strong,
+.white-morning-author .bio-sites a em,
+.white-morning-author .bio-sites a span{color:#000000}
