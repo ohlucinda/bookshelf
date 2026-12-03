@@ -103,3 +103,13 @@ html[lang="en"] .homepage .bookline a{font-weight:400}
 .site-footer .site-footer__intro p{margin:0 0 16px;line-height:1.9;color:#000}
 @media(min-width:1000px){.site-footer h2{font-size:34px}.site-footer h2 small{font-size:17px}}
 @media(max-width:650px){.site-footer{padding-top:36px}.site-footer .site-footer__grid{grid-template-columns:minmax(0,1fr);row-gap:24px}.site-footer .site-footer__visual>img{width:100px}.site-footer .site-footer__author{align-self:auto}}
+
+/* Footer site links: force Lucinda Gold on every text line while hovered. */
+.site-footer .site-footer__links a:hover,
+.site-footer .site-footer__links a:focus-visible,
+.site-footer .site-footer__links a:hover strong,
+.site-footer .site-footer__links a:hover em,
+.site-footer .site-footer__links a:hover span,
+.site-footer .site-footer__links a:focus-visible strong,
+.site-footer .site-footer__links a:focus-visible em,
+.site-footer .site-footer__links a:focus-visible span{color:#E2D9B2!important}
