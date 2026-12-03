@@ -60,4 +60,4 @@ html[lang="en"] .homepage .bookline a{font-weight:400}
 
 
 /* White Morning detail: compact audio players and hide the native download control. */
-.detail.white-morning .inside audio{height:30px}
+.detail.white-morning .inside audio{height:30px!important;min-height:30px!important;max-height:30px!important}
