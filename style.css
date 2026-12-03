@@ -40,3 +40,7 @@ a:not(.cover){display:inline-block;text-decoration:none;transition:transform .2s
 
 /* Mobile: equal separation between works and full-width author profile */
 @media(max-width:650px){.homepage .books.web-books,.homepage .books.honey-books{row-gap:var(--section-gap)}.homepage footer{margin-left:0;margin-right:0}.homepage .bio{grid-template-columns:minmax(0,1fr);gap:24px}.homepage .bio img{width:100px}.homepage .bio-sites{margin-top:40px}}
+
+
+/* English pages use the same Adobe Fonts family as OHLUCINDA. Japanese typography remains unchanged. */
+html[lang="en"] body{font-family:'adobe-caslon-pro',Georgia,serif}
