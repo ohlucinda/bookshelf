@@ -64,10 +64,8 @@ html[lang="en"] .homepage .bookline a{font-weight:400}
 
 
 /* White Morning detail: rebalance title and place the reading link before the introduction. */
-.detail.white-morning h1{font-size:40px;line-height:1.25;margin:8px 0 12px}
 .detail.white-morning .read-action{margin:0 0 28px}
 .detail.white-morning h2{margin-top:0}
-.detail.white-morning h1{font-size:32px;line-height:1.2}@media(max-width:650px){.detail.white-morning h1{font-size:28px}}
 
 /* Keep the reading link typographically identical to the section heading. */
 @media(min-width:1000px){.detail.white-morning .read-link{font-size:21px}}
@@ -82,7 +80,7 @@ html[lang="en"] .homepage .bookline a{font-weight:400}
 
 /* Put the work title first; publication format is secondary metadata. */
 .detail.white-morning .work-heading{display:flex;align-items:baseline;gap:18px;flex-wrap:wrap}
-.detail.white-morning .work-heading h1{order:0;margin:8px 0 12px}
+.detail.white-morning .work-heading h1{order:0;margin:8px 0 28px}
 .detail.white-morning .work-heading .kind{order:1;margin:0 0 0 auto;font-size:10px;color:#777}
 
 /* Keep the AI audio disclaimer discreet and secondary. */
