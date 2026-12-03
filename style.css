@@ -84,3 +84,6 @@ html[lang="en"] .homepage .bookline a{font-weight:400}
 .detail.white-morning .work-heading{display:flex;align-items:baseline;gap:18px;flex-wrap:wrap}
 .detail.white-morning .work-heading h1{order:0;margin:8px 0 12px}
 .detail.white-morning .work-heading .kind{order:1;margin:0 0 0 auto;font-size:10px;color:#777}
+
+/* Keep the AI audio disclaimer discreet and secondary. */
+.detail.white-morning .audio-disclaimer{font-size:11px;line-height:1.65;color:#777;margin:8px 0 12px}
