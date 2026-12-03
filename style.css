@@ -61,3 +61,10 @@ html[lang="en"] .homepage .bookline a{font-weight:400}
 
 /* White Morning detail: compact audio players and hide the native download control. */
 .detail.white-morning .inside audio{height:30px!important;min-height:30px!important;max-height:30px!important}
+
+
+/* White Morning detail: rebalance title and place the reading link before the introduction. */
+.detail.white-morning h1{font-size:48px;line-height:1.25;margin:8px 0 12px}
+.detail.white-morning .read-action{margin:0 0 28px}
+.detail.white-morning h2{margin-top:0}
+@media(max-width:650px){.detail.white-morning h1{font-size:40px}}
