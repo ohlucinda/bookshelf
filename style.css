@@ -85,3 +85,31 @@ html[lang="en"] .homepage .bookline a{font-weight:400}
 
 /* Keep the AI audio disclaimer discreet and secondary. */
 .detail.white-morning .audio-disclaimer{font-size:11px;line-height:1.65;color:#777;margin:8px 0 12px}
+
+
+/* White Morning detail: align the author introduction with the work text and stack site links below the portrait. */
+.white-morning-author{padding-top:65px}
+.white-morning-author .bio{display:grid;grid-template-columns:30% minmax(0,1fr);gap:12%;align-items:stretch;color:#555;font-size:15px}
+.white-morning-author .author-sites-column{min-width:0}
+.white-morning-author .author-sites-column>img{display:block;width:160px;max-width:100%;height:auto}
+.white-morning-author .bio-sites{display:flex;flex-direction:column;align-items:flex-start;gap:18px;margin-top:24px}
+.white-morning-author .bio-sites a{margin:0;line-height:1.55;padding:4px 0}
+.white-morning-author .bio-sites a strong,.white-morning-author .bio-sites a em,.white-morning-author .bio-sites a span{display:block}
+.white-morning-author .bio-sites a strong{font-size:16px;color:#222}
+.white-morning-author .bio-sites a em{font-size:14px}
+.white-morning-author .bio-sites a span{font-size:13px;margin-top:4px;overflow-wrap:anywhere}
+.white-morning-author .author-copy{align-self:center;min-width:0}
+.white-morning-author h2{font-weight:normal;font-size:30px;margin:0 0 20px}
+.white-morning-author h2 small{font-size:15px}
+.white-morning-author .author-intro p{margin:0 0 16px;line-height:1.9}
+@media(min-width:1000px){
+  .white-morning-author .bio{font-size:17px}
+  .white-morning-author h2{font-size:34px}
+  .white-morning-author h2 small{font-size:17px}
+}
+@media(max-width:650px){
+  .white-morning-author{padding-top:36px}
+  .white-morning-author .bio{grid-template-columns:minmax(0,1fr);gap:24px}
+  .white-morning-author .author-sites-column>img{width:100px}
+  .white-morning-author .author-copy{align-self:auto}
+}
