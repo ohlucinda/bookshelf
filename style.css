@@ -79,9 +79,9 @@ html[lang="en"] .homepage .bookline a{font-weight:400}
 @media(max-width:650px){.detail.white-morning{grid-template-columns:1fr;row-gap:24px}.detail.white-morning>.work-cover img{max-width:260px}.detail.white-morning>.accordions{grid-column:1;grid-template-columns:1fr;column-gap:0}}
 
 /* Put the work title first; publication format is secondary metadata. */
-.detail.white-morning .work-heading{display:flex;align-items:baseline;gap:18px;flex-wrap:wrap}
-.detail.white-morning .work-heading h1{order:0;margin:8px 0 28px}
-.detail.white-morning .work-heading .kind{order:1;margin:0 0 0 auto;font-size:10px;color:#777}
+.detail .work-heading{display:flex;align-items:baseline;gap:18px;flex-wrap:wrap}
+.detail .work-heading h1{order:0;margin:8px 0 28px}
+.detail .work-heading .kind{order:1;margin:0 0 0 auto;font-size:10px;color:#777}
 
 /* Keep the AI audio disclaimer discreet and secondary. */
 .detail.white-morning .audio-disclaimer{font-size:11px;line-height:1.65;color:#777;margin:8px 0 12px}
