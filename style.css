@@ -136,3 +136,20 @@ html[lang="en"] .homepage .bookline a{font-weight:400}
 .white-morning-author .bio-sites a strong,
 .white-morning-author .bio-sites a em,
 .white-morning-author .bio-sites a span{color:#000000}
+
+/* Shared author footer: one component and one dimensional system on every bookshelf page. */
+.site-footer{padding-top:65px;margin:0!important;color:#000}
+.site-footer .site-footer__grid{display:grid;grid-template-columns:30% minmax(0,1fr);column-gap:12%;align-items:center}
+.site-footer .site-footer__visual{display:flex;flex-direction:column;align-items:flex-start;gap:32px;min-width:0}
+.site-footer .site-footer__visual>img{display:block;width:160px;max-width:100%;height:auto}
+.site-footer .site-footer__links{display:flex;flex-direction:column;align-items:flex-start;gap:32px;margin:0;padding:0}
+.site-footer .site-footer__links a{display:flex;flex-direction:column;align-items:flex-start;gap:8px;margin:0;padding:0;color:#000;line-height:1.2;text-decoration:none}
+.site-footer .site-footer__links strong{font-size:16px;font-weight:700;color:#000}
+.site-footer .site-footer__links em{font-size:14px;font-style:italic;color:#000}
+.site-footer .site-footer__links span{font-size:13px;color:#000;overflow-wrap:anywhere}
+.site-footer .site-footer__author{align-self:center;min-width:0;color:#000}
+.site-footer h2{margin:0 0 20px;color:#000;font-weight:normal;font-size:30px}
+.site-footer h2 small{font-size:15px;color:#000}
+.site-footer .site-footer__intro p{margin:0 0 16px;line-height:1.9;color:#000}
+@media(min-width:1000px){.site-footer h2{font-size:34px}.site-footer h2 small{font-size:17px}}
+@media(max-width:650px){.site-footer{padding-top:36px}.site-footer .site-footer__grid{grid-template-columns:minmax(0,1fr);row-gap:24px}.site-footer .site-footer__visual>img{width:100px}.site-footer .site-footer__author{align-self:auto}}
