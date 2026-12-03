@@ -1,4 +1,4 @@
-*{box-sizing:border-box}body{margin:0;background:#fff;color:#222;font-family:"Hiragino Mincho ProN"}main{max-width:1000px;margin:auto;padding:16px 20px 80px}a{color:inherit;text-underline-offset:4px}nav{text-align:right;font-size:14px}h1{font-size:clamp(38px,5vw,60px);margin:60px 0 12px}p{line-height:1.9} .subtitle{color:inherit;font-size:15px;margin-left:0;padding-left:0;text-indent:0}.books{display:grid;grid-template-columns:repeat(3,1fr);gap:48px;margin:26px 0 70px}.cover{height:335px;display:flex;align-items:flex-end;justify-content:center}.cover img{max-width:100%;max-height:100%;box-shadow:0 2px 5px #0002;transition:transform .2s}.cover:hover img{transform:translateY(-6px) rotate(-1.5deg)}.bookline{display:flex;align-items:baseline;justify-content:space-between;border-top:1px solid #eee;padding-top:14px}.bookline a{font-size:30px;font-weight:bold}.kind{font-size:13px;color:#555}footer{padding-top:65px}footer h2{font-weight:normal;font-size:30px;margin:0 0 20px}footer h2 small{font-size:15px} .bio{display:grid;grid-template-columns:26% 1fr;gap:48px;color:#555;font-size:15px}.bio img{width:168px;max-width:100%;height:auto;align-self:start}.bio p{margin:0 0 16px}.bio a{font-family:inherit;margin-right:22px}.back{display:block;margin:30px 0;font-size:14px}.detail{display:grid;grid-template-columns:30% 1fr;gap:12%;margin-bottom:60px}.detail img{max-width:100%}.detail h1{margin:8px 0 28px}.detail h2{font-size:19px}.detail p{font-size:15px}.detail .copy,.detail p.kind{font-family:inherit}details{border-bottom:1px solid #eee}details:last-child{border-bottom:0}summary{list-style:none;cursor:pointer;padding:34px 0;display:flex;justify-content:space-between}summary::-webkit-details-marker{display:none}summary:after{content:"";display:block;width:8px;height:8px;border-top:1.5px solid #222;border-right:1.5px solid #222;transform:rotate(45deg);flex-shrink:0;align-self:center;margin-right:5px}details[open]>summary:after{transform:rotate(135deg)}.inside{padding:0 0 24px;font-size:15px;line-height:1.8}.inside audio{width:100%;max-width:460px}.inside h3{font-size:16px;margin:12px 0 4px}.inside p{margin:4px 0 12px}.lyrics{white-space:pre-wrap;font-family:inherit;line-height:1.9}.theme{width:100%;display:block;margin:12px 0}.note h3{font-size:16px;margin-bottom:4px}.note p{margin:0 0 10px}.pending{color:#777;font-size:13px}@media(max-width:650px){main{padding:16px 22px 50px}.books{gap:18px;grid-template-columns:1fr}.cover{height:280px}.bookline{max-width:340px;margin:auto}.detail{grid-template-columns:1fr;gap:24px}.detail>div:first-child>img{max-width:260px}.bio{grid-template-columns:100px 1fr;gap:20px}footer{padding-top:36px}}
+*{box-sizing:border-box}body{margin:0;background:#fff;color:#222;font-family:"Hiragino Mincho ProN"}main{max-width:1000px;margin:auto;padding:16px 20px 80px}a{color:inherit;text-underline-offset:4px}nav{text-align:right;font-size:14px}h1{font-size:clamp(38px,5vw,60px);margin:60px 0 12px}p{line-height:1.9} .subtitle{color:inherit;font-size:15px;margin-left:0;padding-left:0;text-indent:0}.books{display:grid;grid-template-columns:repeat(3,1fr);gap:48px;margin:26px 0 70px}.cover{height:335px;display:flex;align-items:flex-end;justify-content:center}.cover img{max-width:100%;max-height:100%;box-shadow:0 2px 5px #0002;transition:transform .2s}.cover:hover img{transform:translateY(-6px) rotate(-1.5deg)}.bookline{display:flex;align-items:baseline;justify-content:space-between;border-top:1px solid #eee;padding-top:14px}.bookline a{font-size:30px;font-weight:bold}.kind{font-size:13px;color:#555} .back{display:block;margin:30px 0;font-size:14px}.detail{display:grid;grid-template-columns:30% 1fr;gap:12%;margin-bottom:60px}.detail img{max-width:100%}.detail h1{margin:8px 0 28px}.detail h2{font-size:19px}.detail p{font-size:15px}.detail .copy,.detail p.kind{font-family:inherit}details{border-bottom:1px solid #eee}details:last-child{border-bottom:0}summary{list-style:none;cursor:pointer;padding:34px 0;display:flex;justify-content:space-between}summary::-webkit-details-marker{display:none}summary:after{content:"";display:block;width:8px;height:8px;border-top:1.5px solid #222;border-right:1.5px solid #222;transform:rotate(45deg);flex-shrink:0;align-self:center;margin-right:5px}details[open]>summary:after{transform:rotate(135deg)}.inside{padding:0 0 24px;font-size:15px;line-height:1.8}.inside audio{width:100%;max-width:460px}.inside h3{font-size:16px;margin:12px 0 4px}.inside p{margin:4px 0 12px}.lyrics{white-space:pre-wrap;font-family:inherit;line-height:1.9}.theme{width:100%;display:block;margin:12px 0}.note h3{font-size:16px;margin-bottom:4px}.note p{margin:0 0 10px}.pending{color:#777;font-size:13px}@media(max-width:650px){main{padding:16px 22px 50px}.books{gap:18px;grid-template-columns:1fr}.cover{height:280px}.bookline{max-width:340px;margin:auto}.detail{grid-template-columns:1fr;gap:24px}.detail>div:first-child>img{max-width:260px}}
 /* Shared text-link interaction */
 a:not(.cover){display:inline-block;text-decoration:none;transition:transform .2s ease,color .2s ease}a:not(.cover):hover,a:not(.cover):focus-visible{transform:translateY(2px);color:#E2D9B2;text-decoration:none}a:not(.cover):hover *,a:not(.cover):focus-visible *{color:#E2D9B2;transition:color .2s ease}a.back{display:block}@media(prefers-reduced-motion:reduce){a:not(.cover){transition:none}a:not(.cover):hover,a:not(.cover):focus-visible{transform:none}}
 
@@ -8,7 +8,7 @@ a:not(.cover){display:inline-block;text-decoration:none;transition:transform .2s
 .bio-sites{display:flex;flex-wrap:wrap;gap:24px 40px;margin-top:28px}.bio-sites a{margin:0;line-height:1.55;padding:4px 0}.bio-sites a strong,.bio-sites a em,.bio-sites a span{display:block}.bio-sites a strong{font-size:16px;color:#222}.bio-sites a em{font-size:14px}.bio-sites a span{font-size:13px;margin-top:4px;overflow-wrap:anywhere}@media(max-width:650px){.bio-sites{flex-direction:column;align-items:flex-start;gap:18px}.bio-sites a{max-width:100%}}
 
 /* Desktop bookshelf scale */
-@media(min-width:1000px){main{max-width:1150px}h1{font-size:clamp(60px,5.5vw,69px)}.books{gap:55px}.cover{height:385px}.bookline a{font-size:34px}.kind{font-size:15px}.subtitle,.bio{font-size:17px}.bio img{width:193px}.bio{gap:55px}footer h2{font-size:34px}footer h2 small{font-size:17px}.detail p{font-size:17px}.detail h2{font-size:21px}.inside{font-size:17px}}
+@media(min-width:1000px){main{max-width:1150px}h1{font-size:clamp(60px,5.5vw,69px)}.books{gap:55px}.cover{height:385px}.bookline a{font-size:34px}.kind{font-size:15px}.subtitle{font-size:17px}.detail p{font-size:17px}.detail h2{font-size:21px}.inside{font-size:17px}}
 
 /* White Morning: reduce space below final accordion */
 .detail.white-morning{margin-bottom:24px}.white-morning details:last-child>summary{padding-bottom:16px}.white-morning details:last-child>.inside{padding-bottom:0}.white-morning details:last-child>.inside>p:last-child{margin-bottom:0}
@@ -18,28 +18,28 @@ a:not(.cover){display:inline-block;text-decoration:none;transition:transform .2s
 
 /* Balanced shelves for the current four works */
 @media(min-width:651px){.books.web-books,.books.honey-books{grid-template-columns:repeat(2,minmax(0,1fr));max-width:760px;margin-left:auto;margin-right:auto}.books article{min-width:0}.books .bookline{width:100%;max-width:300px;margin-left:auto;margin-right:auto}}
-.books.web-books,.books.honey-books{margin-bottom:55px}.books.honey-books{margin-top:0}.books.honey-books+footer{padding-top:0}
+.books.web-books,.books.honey-books{margin-bottom:55px}.books.honey-books{margin-top:0}
 
 /* Match web cover width to Honey covers without distortion */
 .web-books .cover img{max-width:min(100%,209.375px)}@media(min-width:1000px){.web-books .cover img{max-width:min(100%,240.625px)}}@media(max-width:650px){.web-books .cover img{max-width:min(100%,175px)}}
 
 /* Homepage section alignment */
-.homepage{max-width:800px}.homepage .books.web-books,.homepage .books.honey-books{max-width:none;margin-left:0;margin-right:0;margin-bottom:40px}.homepage .books .bookline{max-width:none}.homepage .books.honey-books{margin-top:0}.homepage footer{padding-top:0}.homepage .bio{grid-template-columns:193px minmax(0,1fr);gap:48px}.homepage .bio-sites{margin-top:var(--section-gap)}@media(max-width:650px){.homepage .bio{grid-template-columns:100px minmax(0,1fr);gap:16px}}
+.homepage{max-width:800px}.homepage .books.web-books,.homepage .books.honey-books{max-width:none;margin-left:0;margin-right:0;margin-bottom:40px}.homepage .books .bookline{max-width:none}.homepage .books.honey-books{margin-top:0}
 
 /* Align author profile with the actual left edge of the first cover */
-@media(min-width:651px){.homepage footer{margin-left:max(0px,calc((100% - 48px)/4 - 104.6875px))}}@media(min-width:1000px){.homepage footer{margin-left:max(0px,calc((100% - 55px)/4 - 120.3125px))}}@media(max-width:650px){.homepage footer{margin-left:max(0px,calc((100% - 175px)/2))}.homepage .bio{grid-template-columns:100px minmax(0,1fr);margin-right:0}.homepage footer{margin-right:0}}
+
 
 /* Center homepage title and subtitle */
 .homepage>h1,.homepage>.subtitle{text-align:center}
 
 /* Uniform vertical spacing between homepage sections */
-.homepage{--section-gap:100px}.homepage>h1{margin-bottom:0}.homepage>.subtitle{margin-top:16px;margin-bottom:0}.homepage .books.web-books{margin-top:var(--section-gap)}.homepage .books.web-books,.homepage .books.honey-books{margin-bottom:var(--section-gap)}.homepage .books.honey-books{margin-top:0}.homepage footer{padding-top:0}
+.homepage{--section-gap:100px}.homepage>h1{margin-bottom:0}.homepage>.subtitle{margin-top:16px;margin-bottom:0}.homepage .books.web-books{margin-top:var(--section-gap)}.homepage .books.web-books,.homepage .books.honey-books{margin-bottom:var(--section-gap)}.homepage .books.honey-books{margin-top:0}
 
 /* Remove unused space above homepage covers while retaining image dimensions */
 .homepage .books .cover{height:auto;align-items:flex-start}.homepage .books .cover img{max-height:335px}@media(min-width:1000px){.homepage .books .cover img{max-height:385px}}@media(max-width:650px){.homepage .books .cover img{max-height:280px}}
 
 /* Mobile: equal separation between works and full-width author profile */
-@media(max-width:650px){.homepage .books.web-books,.homepage .books.honey-books{row-gap:var(--section-gap)}.homepage footer{margin-left:0;margin-right:0}.homepage .bio{grid-template-columns:minmax(0,1fr);gap:24px}.homepage .bio img{width:100px}.homepage .bio-sites{margin-top:40px}}
+@media(max-width:650px){.homepage .books.web-books,.homepage .books.honey-books{row-gap:var(--section-gap)}}
 
 
 /* English pages use the same Adobe Fonts family as OHLUCINDA. Japanese typography remains unchanged. */
@@ -86,56 +86,6 @@ html[lang="en"] .homepage .bookline a{font-weight:400}
 /* Keep the AI audio disclaimer discreet and secondary. */
 .detail.white-morning .audio-disclaimer{font-size:11px;line-height:1.65;color:#777;margin:8px 0 12px}
 
-
-/* White Morning detail: align the author introduction with the work text and stack site links below the portrait. */
-.white-morning-author{padding-top:65px}
-.white-morning-author .bio{display:grid;grid-template-columns:30% minmax(0,1fr);gap:12%;align-items:stretch;color:#555;font-size:15px}
-.white-morning-author .author-sites-column{min-width:0}
-.white-morning-author .author-sites-column>img{display:block;width:160px;max-width:100%;height:auto}
-.white-morning-author .bio-sites{display:flex;flex-direction:column;align-items:flex-start;gap:18px;margin-top:24px}
-.white-morning-author .bio-sites a{margin:0;line-height:1.55;padding:4px 0}
-.white-morning-author .bio-sites a strong,.white-morning-author .bio-sites a em,.white-morning-author .bio-sites a span{display:block}
-.white-morning-author .bio-sites a strong{font-size:16px;color:#222}
-.white-morning-author .bio-sites a em{font-size:14px}
-.white-morning-author .bio-sites a span{font-size:13px;margin-top:4px;overflow-wrap:anywhere}
-.white-morning-author .author-copy{align-self:center;min-width:0}
-.white-morning-author h2{font-weight:normal;font-size:30px;margin:0 0 20px}
-.white-morning-author h2 small{font-size:15px}
-.white-morning-author .author-intro p{margin:0 0 16px;line-height:1.9}
-@media(min-width:1000px){
-  .white-morning-author .bio{font-size:17px}
-  .white-morning-author h2{font-size:34px}
-  .white-morning-author h2 small{font-size:17px}
-}
-@media(max-width:650px){
-  .white-morning-author{padding-top:36px}
-  .white-morning-author .bio{grid-template-columns:minmax(0,1fr);gap:24px}
-  .white-morning-author .author-sites-column>img{width:100px}
-  .white-morning-author .author-copy{align-self:auto}
-}
-
-
-/* White Morning detail: keep the portrait-to-links gap identical to the gap between the two links. */
-.white-morning-author .author-sites-column{display:flex;flex-direction:column;gap:32px}
-.white-morning-author .bio-sites{gap:32px;margin-top:0}
-.white-morning-author .bio-sites a{display:grid;grid-template-columns:minmax(0,1fr);row-gap:8px;line-height:1.2;padding:0}
-.white-morning-author .bio-sites a strong,
-.white-morning-author .bio-sites a em,
-.white-morning-author .bio-sites a span{display:block;line-height:1.2;margin:0}
-
-
-/* White Morning author footer: use true black for all author text and site links. */
-.white-morning-author,
-.white-morning-author .bio,
-.white-morning-author .author-copy,
-.white-morning-author h2,
-.white-morning-author h2 small,
-.white-morning-author .author-intro,
-.white-morning-author .author-intro p,
-.white-morning-author .bio-sites a,
-.white-morning-author .bio-sites a strong,
-.white-morning-author .bio-sites a em,
-.white-morning-author .bio-sites a span{color:#000000}
 
 /* Shared author footer: one component and one dimensional system on every bookshelf page. */
 .site-footer{padding-top:65px;margin:0!important;color:#000}
