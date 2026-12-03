@@ -113,3 +113,11 @@ html[lang="en"] .homepage .bookline a{font-weight:400}
   .white-morning-author .author-sites-column>img{width:100px}
   .white-morning-author .author-copy{align-self:auto}
 }
+
+
+/* White Morning detail: use exact, equal spacing within and between the two author-site links. */
+.white-morning-author .bio-sites{gap:32px}
+.white-morning-author .bio-sites a{display:grid;grid-template-columns:minmax(0,1fr);row-gap:8px;line-height:1.2;padding:0}
+.white-morning-author .bio-sites a strong,
+.white-morning-author .bio-sites a em,
+.white-morning-author .bio-sites a span{display:block;line-height:1.2;margin:0}
