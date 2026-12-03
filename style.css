@@ -57,3 +57,7 @@ html[lang="en"] body{font-family:'adobe-caslon-pro',Georgia,serif}
 /* English homepage: use regular weight for the main title and book titles. */
 html[lang="en"] .homepage>h1,
 html[lang="en"] .homepage .bookline a{font-weight:400}
+
+
+/* White Morning detail: compact audio players and hide the native download control. */
+.detail.white-morning .inside audio{height:30px}
