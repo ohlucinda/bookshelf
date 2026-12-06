@@ -1,0 +1,29 @@
+html{scrollbar-gutter:stable}
+.shelf-heading .bookline{gap:9px;align-items:baseline}
+.shelf-heading .bookline a{font-size:clamp(20px,2.6vw,27px);line-height:1.2}
+.shelf-heading .kind{white-space:nowrap}
+.homepage.english-shelf .books.shelf-heading .cover{height:auto;aspect-ratio:2/3;max-width:175px;margin:0 auto 12px}
+.homepage.english-shelf .books.shelf-heading .cover img{width:100%;height:100%;max-height:none;object-fit:contain;box-shadow:none;filter:drop-shadow(0 2px 3px #0002)}
+@media(min-width:651px){
+.homepage.english-shelf{max-width:920px}
+.homepage.english-shelf .books.shelf-heading{grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}
+.homepage.english-shelf .books.shelf-heading .cover{max-width:205px}
+}
+@media(min-width:1000px){
+.homepage.english-shelf .books.shelf-heading .cover{max-width:235px}
+}
+@media(max-width:650px){.homepage.english-shelf .books.shelf-heading .bookline{max-width:340px}}
+.honey-preview{max-width:920px}
+.honey-preview .back{margin:46px 0 32px}
+.honey-preview .detail{column-gap:9%;grid-template-columns:minmax(0,31%) minmax(0,1fr);align-items:start}
+.honey-preview .detail img{width:100%;height:auto;display:block;box-shadow:0 2px 5px #0002}
+.honey-preview .work-heading .kind{font-size:13px}
+.honey-preview .work-heading h1{font-weight:400;margin-bottom:2px}
+.honey-preview .byline{margin:0 0 38px}
+.honey-preview .synopsis{max-width:57ch}
+.honey-preview .synopsis p{font-size:18px;line-height:1.55;margin:0 0 .62em}
+@media(max-width:650px){
+.honey-preview .detail{grid-template-columns:1fr}
+.honey-preview .detail img{max-width:175px;margin:auto}
+.honey-preview .synopsis p{font-size:17px}
+}
