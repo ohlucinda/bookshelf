@@ -76,3 +76,10 @@
 - 動きと色の変化は自然な短いトランジションで切り替える。
 - 明示的なデザイン例外がある場合を除き、サイト内のリンクに共通適用する。
 
+## 全サイト共通・フォント運用ルール（現行確定）
+
+- 日本語：Hiragino Mincho ProNのみ。
+- 英語：Adobe Caslon Pro（adobe-caslon-pro）のみ。
+- 代替フォント、フォールバック、generic familyは使用しない。
+- Jimbo Std ExpandedはOHLUCINDA HOME最上位のOHLUCINDAワードマークだけに使用できる。このリポジトリ内のページには適用しない。
+- フォントが読み込めない場合は代替せず未解決として報告する。
