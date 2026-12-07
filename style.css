@@ -43,11 +43,11 @@ a:not(.cover){display:inline-block;text-decoration:none;transition:transform .2s
 
 
 /* English pages use the same Adobe Fonts family as OHLUCINDA. Japanese typography remains unchanged. */
-html[lang="en"] body{font-family:'adobe-caslon-pro',Georgia,serif}
+html[lang="en"] body{font-family:'adobe-caslon-pro'}
 
 
 /* English fragments on Japanese pages use Adobe Caslon Pro; Japanese text keeps its existing font. */
-:lang(en){font-family:'adobe-caslon-pro',Georgia,serif}
+:lang(en){font-family:'adobe-caslon-pro'}
 
 
 /* White Morning: make the primary reading link easier to notice. */
