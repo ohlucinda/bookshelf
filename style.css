@@ -113,8 +113,3 @@ html[lang="en"] .homepage .bookline a{font-weight:400}
 .site-footer .site-footer__links a:focus-visible strong,
 .site-footer .site-footer__links a:focus-visible em,
 .site-footer .site-footer__links a:focus-visible span{color:#E2D9B2!important}
-
-
-/* Japanese homepage: one shared two-column grid, ordered down each column. */
-@media(min-width:651px){.homepage .bookshelf-grid{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(4,auto);grid-auto-flow:column;column-gap:55px;row-gap:100px;max-width:none;margin:100px 0}.homepage .bookshelf-grid article{min-width:0}.homepage .bookshelf-grid .cover{height:auto;align-items:flex-start}.homepage .bookshelf-grid .bookline{max-width:none}}
-@media(max-width:650px){.homepage .bookshelf-grid{grid-template-columns:1fr;grid-template-rows:none;grid-auto-flow:row;row-gap:100px;margin:100px 0}.homepage .bookshelf-grid article{min-width:0}}
