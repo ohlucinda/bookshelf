@@ -113,3 +113,7 @@ html[lang="en"] .homepage .bookline a{font-weight:400}
 .site-footer .site-footer__links a:focus-visible strong,
 .site-footer .site-footer__links a:focus-visible em,
 .site-footer .site-footer__links a:focus-visible span{color:#E2D9B2!important}
+
+
+/* Match the Honey-series row spacing to the homepage's 100px section spacing. */
+@media(min-width:651px){.homepage .books.honey-books{row-gap:var(--section-gap)}}
