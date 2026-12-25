@@ -1,14 +1,8 @@
 html{scrollbar-gutter:stable}
 .shelf-heading .kind{white-space:nowrap}
-@media(min-width:651px){
-.homepage.english-shelf{max-width:920px}
-.homepage.english-shelf .books.shelf-heading{grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}
-.homepage.english-shelf .books.shelf-heading .cover{max-width:205px}
-}
-@media(min-width:1000px){
-.homepage.english-shelf .books.shelf-heading .cover{max-width:235px}
-}
-@media(max-width:650px){.homepage.english-shelf .books.shelf-heading .bookline{max-width:340px}}
+/* Match the Japanese bookshelf's two-column width and exact grid gaps. */
+@media(min-width:651px){.homepage.english-shelf{max-width:800px}.homepage.english-shelf .books.shelf-heading{grid-template-columns:repeat(2,minmax(0,1fr));gap:48px;max-width:760px;margin-left:auto;margin-right:auto}}
+@media(min-width:1000px){.homepage.english-shelf .books.shelf-heading{gap:55px}}
 .honey-preview{max-width:920px}
 .honey-preview .back{margin:46px 0 32px}
 .honey-preview .detail{column-gap:9%;grid-template-columns:minmax(0,31%) minmax(0,1fr);align-items:start}
