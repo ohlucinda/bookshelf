@@ -17,3 +17,6 @@ html{scrollbar-gutter:stable}
 .honey-preview .detail img{max-width:175px;margin:auto}
 .honey-preview .synopsis p{font-size:17px}
 }
+
+/* Short English introduction beneath each bookshelf card. */
+.homepage.english-shelf .shelf-description{max-width:300px;margin:12px auto 0;font-size:15px;line-height:1.7}
